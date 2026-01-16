@@ -1,5 +1,4 @@
 # Teachable-Machine-Project-List
-# 🧠 Teachable Machine Project Ideas
 
 A collection of **simple, innovative, and beginner-friendly Teachable Machine projects** covering **all modules**:  
 Image Classification, Audio Classification, and Pose Detection.
